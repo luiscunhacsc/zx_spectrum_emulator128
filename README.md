@@ -1,5 +1,8 @@
 # ZX Spectrum 48K / 128K Emulator (C99 + SDL2)
 
+**Author:** Luís Simões da Cunha  
+**License:** MIT (see [LICENSE](LICENSE))
+
 ## Contents
 - `src/z80.h` / `src/z80.c`: Complete Zilog Z80 CPU emulator (all standard & undocumented opcodes, flags, IM 0/1/2, WZ/MEMPTR).
 - `src/ay8912.h`: General Instrument AY-3-8912 3-channel PSG + noise + hardware envelope synthesizer.
@@ -53,3 +56,7 @@ Place the official 48K and 128K ROM images in the `roms/` directory:
 - **Arrow Keys / Backspace**: Mapped to `CAPS SHIFT` + `5/6/7/8/0`
 
 The emulator runs fullscreen inside a CRT-style television frame with scanlines.
+
+## Author & License
+- **Author:** Luís Simões da Cunha
+- **License:** Released under the [MIT License](LICENSE). Copyright (c) 2026 Luís Simões da Cunha.

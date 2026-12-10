@@ -1,3 +1,9 @@
+/*
+ * ZX Spectrum 48K / 128K Emulator
+ * Author: Luís Simões da Cunha
+ * License: MIT
+ */
+
 #ifndef _WIN32
 #define _DEFAULT_SOURCE
 #define _XOPEN_SOURCE 700

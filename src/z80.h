@@ -1,3 +1,9 @@
+/*
+ * Zilog Z80 CPU Emulator
+ * Author: Luís Simões da Cunha
+ * License: MIT
+ */
+
 #ifndef Z80_H
 #define Z80_H
 

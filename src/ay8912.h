@@ -1,3 +1,9 @@
+/*
+ * General Instrument AY-3-8912 PSG Emulator
+ * Author: Luís Simões da Cunha
+ * License: MIT
+ */
+
 #ifndef AY8912_H
 #define AY8912_H
 

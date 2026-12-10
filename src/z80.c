@@ -1,3 +1,9 @@
+/*
+ * Zilog Z80 CPU Emulator
+ * Author: Luís Simões da Cunha
+ * License: MIT
+ */
+
 #include "z80.h"
 #include <string.h>
 
